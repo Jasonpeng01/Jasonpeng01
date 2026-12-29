@@ -12,10 +12,18 @@
 
 ## 机器人与感知
 
+### [在线体验点云实验室](https://jasonpeng01.github.io/robotics-labs/)
+
+同一座货场，只有一次扫描看到了右侧的墙。拖动时间轴，比较标准 ICP 和截尾 ICP 如何对齐货车与龙门吊。还可以改变体素大小和聚类半径，观察哪些细节会消失，哪些货箱会被合并。
+
+[![点云实验室 · 配准轨迹与误差曲线](https://raw.githubusercontent.com/Jasonpeng01/robotics-labs/main/preview.jpg)](https://jasonpeng01.github.io/robotics-labs/)
+
+[算法源码与本地 PCD 报告](https://github.com/Jasonpeng01/robotics-labs) · [自动测试](https://github.com/Jasonpeng01/robotics-labs/actions/workflows/test.yml)
+
 | 项目 | 可以从这里开始 |
 | --- | --- |
 | [TurtleBot3 导航控制台](https://github.com/Jasonpeng01/ROS2-) | 在 Gazebo 里打开一个世界，用 Qt 面板切换建图和导航，跟踪地图、里程计与路径。 |
-| [ROS 2 机器人实验](https://github.com/Jasonpeng01/robotics-labs) | 用小样本验证体素滤波和 ICP 配准，再看 RViz 点云回放、矿山场景与差速机器人模型。 |
+| [ROS 2 机器人实验](https://github.com/Jasonpeng01/robotics-labs) | 在 RViz 回放点云，在 Gazebo 查看矿山场景、差速巡检车和 Lite3 仿真脚本。 |
 | [myCobot 280 指令控制台](https://github.com/Jasonpeng01/mycobot-command-studio) | 输入“招手”，从关键词解析跟到动作队列。默认演示模式无需连接机械臂。 |
 | [智瞳护林](https://github.com/Jasonpeng01/forest-vision-lab) | 查看 YOLO 检测、热力图和林业诊断报告如何衔接，比较离线规则与模型输出。 |
 
